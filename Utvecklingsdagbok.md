@@ -5,3 +5,4 @@ Bestämde idé, skrev en kort idébeskrivning, funktionalitet och ritade skiss f
 Inget svårt än.
 ### Vad ska jag göra nästa gång?
 Göra ER-diagram och sen börja skapa vagrant-miljön etc.
+***
