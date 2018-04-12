@@ -15,3 +15,12 @@ Att komma på hur många tabeller jag skulle ha samt hur de skulle vara sammanko
 ### Vad ska jag göra nästa gång?
 Börja att koda layout och index strukturen sen börja skapa loginsystemet.
 ***
+
+## 29:e Mars
+### Vad har jag gjort?
+Började göra loginsystemet och fixa lite css och struktur för förstasidan.
+### Vad var svårt?
+Ingenting egentligen eftersom jag gjort flera loginsystem tidigare, om det var något jag glömt av kollade jag bara på ett gammalt projekt för att bli påmind.
+### Vad ska jag göra nästa gång?
+Fortsätta att göra klart loginsystemet och hinner jag det ska jag börja göra på shopsidan.
+***
