@@ -24,3 +24,12 @@ Ingenting egentligen eftersom jag gjort flera loginsystem tidigare, om det var n
 ### Vad ska jag göra nästa gång?
 Fortsätta att göra klart loginsystemet och hinner jag det ska jag börja göra på shopsidan.
 ***
+
+## 14:e April
+### Vad har jag gjort?
+Gjorde klart loginsystemet och fixade css för login och register. Fixade även en logout knapp och att man välkomnas när man loggar in. Efter det började jag att skapa strukturen för shopen utifrån skissarna jag gjort.
+### Vad var svårt?
+Med loginsystemet tog det ett tag att lista ut alla saker som kunde gå fel och sedan fixa felmeddelanden för dom. Med strukturen var jag osäker på hur jag skulle få varorna att lägga sig på flera rader och det lyckades jag inte göra denna lektionen.
+### Vad ska jag göra nästa gång?
+Använda CSS grid för att bygga upp varorna och placera dem som jag vill. Sen börja att hämta information om mängden varor och priser mm och sedan visa det på shopsidan.
+***
