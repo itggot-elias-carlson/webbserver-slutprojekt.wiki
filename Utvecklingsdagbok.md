@@ -25,11 +25,20 @@ Ingenting egentligen eftersom jag gjort flera loginsystem tidigare, om det var n
 Fortsätta att göra klart loginsystemet och hinner jag det ska jag börja göra på shopsidan.
 ***
 
-## 14:e April
+## 12:e April
 ### Vad har jag gjort?
 Gjorde klart loginsystemet och fixade css för login och register. Fixade även en logout knapp och att man välkomnas när man loggar in. Efter det började jag att skapa strukturen för shopen utifrån skissarna jag gjort.
 ### Vad var svårt?
 Med loginsystemet tog det ett tag att lista ut alla saker som kunde gå fel och sedan fixa felmeddelanden för dom. Med strukturen var jag osäker på hur jag skulle få varorna att lägga sig på flera rader och det lyckades jag inte göra denna lektionen.
 ### Vad ska jag göra nästa gång?
 Använda CSS grid för att bygga upp varorna och placera dem som jag vill. Sen börja att hämta information om mängden varor och priser mm och sedan visa det på shopsidan.
+***
+
+## 19:e April
+### Vad har jag gjort?
+Fixade ett rutmönster där varorna ska visas med hjälp av css grid. Hämtade också info om varorna och visade dom på shop-sidan.
+### Vad var svårt?
+Att få rutmönstret centrerat och sedan att visa varorna. Hade inte insett att mitt resultat med varorna i bestod av en lista med en hash i, inte bara hash. 
+### Vad ska jag göra nästa gång?
+Göra det möjligt att lägga till varor i en kundvagn och sedan visa kundvagnen. Om jag hinner ska jag också försöka göra sidor för varje vara där en beskrivning visas.
 ***
