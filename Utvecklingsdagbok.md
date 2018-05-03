@@ -62,3 +62,10 @@ Att lyckas få bilderna på produkterna att visas och att göra så att produkte
 ### Vad ska jag göra nästa gång?
 Skriva mapp-, och filstruktur, möjligen rita ett nytt ER-diagram och göra ett sekvensdiagram.
 ***
+
+3:e Maj Hemma
+### Vad har jag gjort?
+Skapat ett sekvensdiagram för ett lyckad och misslyckat försök att lägga till en vara i kundvagn. Skrivit en mapp-, och filstruktur samt spelat in applikationen.
+### Vad var svårt?
+Att veta exakt hur sekvensdiagrammet skulle se ut.
+***
