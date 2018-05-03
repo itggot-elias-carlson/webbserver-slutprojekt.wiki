@@ -42,3 +42,12 @@ Att få rutmönstret centrerat och sedan att visa varorna. Hade inte insett att 
 ### Vad ska jag göra nästa gång?
 Göra det möjligt att lägga till varor i en kundvagn och sedan visa kundvagnen. Om jag hinner ska jag också försöka göra sidor för varje vara där en beskrivning visas.
 ***
+
+## 30:e April
+### Vad har jag gjort?
+La till funktionen att lägga till varor i en kundvagn om man är inloggad. Man kan sedan se kundvagnen och hur många av varje vara man har köpt.
+### Vad var svårt?
+Jag har redan gjort en uppgift med en kundvagn tidigare så jag hade koll på det mesta. Det svåraste var att lista ut hur jag skulle visa vilken information då jag använde each loopar och infon låg i hashar inuti en array.
+### Vad ska jag göra nästa gång?
+Göra det möjligt att ta bort varor från kundvagnen, visa kundvagnen på ett bättre sätt (kanske med js) och sedan göra en beskrivning av mapp-, och filstrukturen.
+***
