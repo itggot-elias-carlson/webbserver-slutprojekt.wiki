@@ -51,3 +51,14 @@ Jag har redan gjort en uppgift med en kundvagn tidigare så jag hade koll på de
 ### Vad ska jag göra nästa gång?
 Göra det möjligt att ta bort varor från kundvagnen, visa kundvagnen på ett bättre sätt (kanske med js) och sedan göra en beskrivning av mapp-, och filstrukturen.
 ***
+
+3:e Maj
+### Vad har jag gjort?
+Gjorde en separat sida för kundvagnen där man både kan se sin kundvagn och ta bort varor i den. Går bara att komma åt om man är inloggad och har lagt till varor i sin kundvagn. Fixade bakgrundsbilder till produkterna och la till beskrivning samt ändrade lite design. 
+
+Jag valde även att ta bort funktionaliteterna att kunna söka efter varor, sortera varor efter kategori, välja mellan lista eller rutor för att visa varorna, att användare ska kunna redigera sina profiler samt att admin ska kunna ta bort, ändra och lägga till produkter. Anledningen varför är för att de inte är nödvändiga för att hemsidan ska uppfylla kraven och för att jag inte kommer ha tid att göra klart dom.
+### Vad var svårt?
+Att lyckas få bilderna på produkterna att visas och att göra så att produkter försvinner helt ifrån kundvagnen om mängden av den varan man hade blev 0.
+### Vad ska jag göra nästa gång?
+Skriva mapp-, och filstruktur, möjligen rita ett nytt ER-diagram och göra ett sekvensdiagram.
+***
